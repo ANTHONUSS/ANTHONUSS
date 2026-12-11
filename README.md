@@ -1,6 +1,6 @@
 # Hi, I'm **Anthony** 👋🤓
 
-Computer science student at Lyon 1 and passionate about anything tech!  
+Computer science student at Lyon 1 University in France, passionate about anything tech!  
 My goal? Become a developer and teach later on. In the meantime, I spend my time learning, tinkering and starting new projects.
 
 ---
